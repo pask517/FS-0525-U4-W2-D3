@@ -16,6 +16,6 @@ public class Main {
 
         Stream<String>match=list.stream().filter(element->element.contains("Sol"));
         match.forEach(element-> System.out.println("Elemento: "+element));
-       
+
     }
 }
